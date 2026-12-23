@@ -1,0 +1,19 @@
+cat << 'EOF' > .gitignore
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# VS Code local settings
+.vscode/
+EOF
